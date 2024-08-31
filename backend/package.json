@@ -4,11 +4,11 @@
   "description": "",
   "main": "./backend/index.ts",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"cd ../frontend && npm run dev\"",
+    "dev": "node init && concurrently \"npm run server\" \"cd ../frontend && npm run dev\"",
     "server": "nodemon index.ts",
-    "build": "npm install && npx tsc",
+    "build": "node init && npm install && npx tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node ./dist/index.js"
+    "start": "node init && node ./dist/index.js"
   },
   "author": "",
   "license": "ISC",
